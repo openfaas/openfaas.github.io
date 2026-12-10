@@ -60,7 +60,7 @@ If you already have OpenFaaS installed, then you can run the command again to up
 
 The new [IngressOperator](https://github.com/openfaas-incubator/ingress-operator) will create TLS records and Ingress entries for our new sites. This means that users can reach our endpoints through a custom domain.
 
-The IngressOperator supports the followin options: [Nginx](https://github.com/kubernetes/ingress-nginx), [Traefik](https://docs.traefik.io/user-guide/kubernetes/) and Zalando's [Skipper](https://opensource.zalando.com/skipper/kubernetes/ingress-controller/).
+The IngressOperator supports the followin options: [Nginx](https://github.com/kubernetes/ingress-nginx), [Traefik](https://doc.traefik.io/traefik/v1.7/user-guide/kubernetes/) and Zalando's [Skipper](https://opensource.zalando.com/skipper/kubernetes/ingress-controller/).
 
 I will be using Nginx for today's tutorial:
 
